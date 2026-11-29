@@ -3,7 +3,7 @@
     "Author": "Exicross",
     "Name": "SDT - Simple Damage Tracker",
     "InternalName": "FfxivDpsMeter",
-    "AssemblyVersion": "0.6.11.0",
+    "AssemblyVersion": "0.6.14.0",
     "Punchline": "Party damage and healing inside FFXIV.",
     "Description": "An in-game tracker for party damage, healing, and deaths in FFXIV. Works without ACT.",
     "ApplicableVersion": "any",
@@ -15,10 +15,11 @@
     ],
     "RepoUrl": "https://github.com/Exicross/Exis-better-plugins",
     "IconUrl": "https://raw.githubusercontent.com/Exicross/Exis-better-plugins/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/Exicross/Exis-better-plugins/releases/download/v0.6.11/SDT-0.6.11.zip",
-    "DownloadLinkUpdate": "https://github.com/Exicross/Exis-better-plugins/releases/download/v0.6.11/SDT-0.6.11.zip",
+    "DownloadLinkInstall": "https://github.com/Exicross/Exis-better-plugins/releases/download/v0.6.14/SDT-0.6.14.zip",
+    "DownloadLinkUpdate": "https://github.com/Exicross/Exis-better-plugins/releases/download/v0.6.14/SDT-0.6.14.zip",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "Changelog": "Updated the settings layout, added open-world auto-opening and bulk location selection, and enabled background tracking in Guildhests, Eureka, Bozja, and Occult Crescent."
   },
   {
     "Author": "BetterMap",
